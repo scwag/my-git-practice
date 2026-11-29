@@ -1,2 +1,2 @@
-console.log('Step 1');
-console.log('Step 2');
+sd::cout << "step 1"
+sd::cout << "step 2"
